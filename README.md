@@ -8,7 +8,7 @@ nothing leaves your machine.
 > Unofficial student project. Answers can be wrong or out of date. Always check
 > [csulb.edu](https://www.csulb.edu) for official information.
 
-<!-- add a screenshot of the Streamlit app here -->
+![Chat demo](screenshot.png)
 
 ## How it works
 
