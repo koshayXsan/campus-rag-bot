@@ -1,0 +1,31 @@
+CSULB Grades, GPA, CR/NC Limits and Incompletes (summary notes)
+Source: https://www.csulb.edu/student-records/understanding-grades-and-grading
+Retrieved: December 2, 2026. Unofficial notes; always confirm on the official page.
+
+GRADE SYMBOLS
+- A (4 points), B (3), C (2), D (1), F (0): all count in GPA.
+- WU / U: stopped without officially withdrawing and not enough work to grade; counts as 0 points (like an F).
+- I (Incomplete), AU (Audit), CR (Credit, usually A-C level), NC (No Credit, usually D/F/WU level), RD (report delayed by the department), RP (report in progress for multi-term courses), W (approved withdrawal after week 2), WE (withdrawal for extenuating circumstances): none of these count in GPA.
+- Graduate students: grades in 100- and 200-level courses are left out of the overall GPA.
+
+CR/NC LIMITS (UNDERGRADUATES)
+- Max 24 units total, 12 upper-division units, and 8 units per semester (old pass/fail units count too).
+- Exceptions: courses taken elsewhere, courses offered only as CR/NC, credit by exam.
+- Request CR/NC before Census with major advisor approval. Generally you can't switch back to a letter grade after the add deadline (unless a new major requires a letter grade).
+- For graduate students, per the grade equivalency table: in 100/200-level courses, A, B or C becomes No Credit; in 300-600-level courses, A or B becomes Credit.
+
+INCOMPLETE (I)
+- Instructor's choice; you must have finished roughly two-thirds or more of the course.
+- Instructor creates an Incomplete Grade Agreement; you accept it in MyCSULB within 30 days after the term ends.
+- Finish within one calendar year of the term's last day (or the earlier agreed date), otherwise the "grade without further work" is assigned.
+- You can't re-enroll in a class while you have an I in it.
+
+HOW GPA IS CALCULATED
+- Grade points x units for each course, summed, divided by total units attempted.
+- Example: three B's and one C in four 3-unit courses = (3x3x3 + 2x3) = 33 points / 12 units = 2.75.
+- W, WE, CR/NC, AU don't factor in.
+
+GRADES POSTING AND CHANGES
+- Grades appear in MyCSULB Student Center (my.csulb.edu) about 3 weeks after the semester ends.
+- Think a grade is wrong? Talk to the instructor; grade changes must be requested within one term of the grade being assigned.
+- Mid-term progress reports (optional, not on transcript, not in GPA) can also be viewed in Student Center.

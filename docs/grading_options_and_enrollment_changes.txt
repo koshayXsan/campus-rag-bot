@@ -1,0 +1,21 @@
+CSULB Enrollment Options: CR/NC, Audit, Lab Sections, Variable Units (summary notes)
+Source: https://www.csulb.edu/student-records/enrollment-options
+Retrieved: December 2, 2026. Unofficial notes; always confirm on the official page.
+
+CHANGING TO CREDIT/NO CREDIT (CR/NC) OR AUDIT (AU)
+- Only some classes allow these; check the catalog. Neither affects GPA.
+- CR/NC needs approval from your major advisor. Audit needs the instructor's approval.
+- How: MyCSULB Student Center > Academics > Enrollment Adjustments > Enrollment Options > Create New Request. Pick "Change to CR/NC" or "Change to Audit", give a justification, submit. If the option isn't in the dropdown, that class doesn't allow it.
+- Spring 2027 deadline to change grading option: February 17, 2027 (see Key Dates).
+
+SWITCHING A LAB / ACTIVITY SECTION (related component)
+- Allowed freely through the end of week 2 (shorter for winter/summer). After that, approval is required.
+- Before self-service registration closes, use "Edit a Class"; after, submit a "Change related component" request through the same Enrollment Options menu.
+
+VARIABLE-UNIT CLASSES
+- Unit count depends on the work you'll do. Change it freely through end of week 2; after that, approval is required.
+- Use "Edit a Class" before self-service closes, or a "Change variable units" request after.
+
+GENERAL
+- All requests, including approvals, must be finished by the deadline on Key Dates and Deadlines.
+- Requests route to approvers automatically; you get an email when it's processed.
